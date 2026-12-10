@@ -72,7 +72,7 @@ Lead Bank is a Kansas City-chartered FDIC-insured bank operating as a sponsor ba
 
 Everything profiled for Lead Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lead-bank/](https://apis.io/providers/lead-bank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (22)
+### APIs (38)
 
 - [Lead Bank Lend API](https://apis.io/apis/lead-bank/lend/) — Embedded-credit API supporting term loans, revolving lines of credit, in-app financing, and buy-now-pay-later products. Covers origination, underwriting,…
 - [Lead Bank Move API](https://apis.io/apis/lead-bank/move/) — Money-movement API spanning ACH, instant payments (RTP / FedNow), domestic and international wires, stablecoin transfers, and partner-configurable payment…
@@ -96,10 +96,32 @@ Everything profiled for Lead Bank is published on APIs.io rather than in this re
 - [Lead Bank Subledger Balances API](https://apis.io/apis/lead-bank/lead-bank-subledger-balances-api/) — The Subledger Balances API from Lead Bank — 2 operation(s) for subledger balances.
 - [Lead Bank Wire API](https://apis.io/apis/lead-bank/lead-bank-wire-api/) — The Wire API from Lead Bank — 4 operation(s) for wire.
 - [Lead Bank O Auth API](https://apis.io/apis/lead-bank/lead-bank-oauth-api/) — The OAuth API from Lead Bank — 1 operation(s) for oauth.
+- [Lead Bank Application API](https://apis.io/apis/lead-bank/lead-bank-application-api/) — The Application API from Lead Bank — 3 operation(s) for application.
+- [Lead Bank Core Account API](https://apis.io/apis/lead-bank/lead-bank-core-account-api/) — The Core Account API from Lead Bank — 2 operation(s) for core account.
+- [Lead Bank Core Balance API](https://apis.io/apis/lead-bank/lead-bank-core-balance-api/) — The Core Balance API from Lead Bank — 2 operation(s) for core balance.
+- [Lead Bank Core Transaction API](https://apis.io/apis/lead-bank/lead-bank-core-transaction-api/) — The Core Transaction API from Lead Bank — 2 operation(s) for core transaction.
+- [Lead Bank Files API](https://apis.io/apis/lead-bank/lead-bank-files-api/) — The Files API from Lead Bank — 2 operation(s) for files.
+- [Lead Bank Receivable API](https://apis.io/apis/lead-bank/lead-bank-receivable-api/) — The Receivable API from Lead Bank — 2 operation(s) for receivable.
+- [Lead Bank Receivable Sale API](https://apis.io/apis/lead-bank/lead-bank-receivable-sale-api/) — The Receivable Sale API from Lead Bank — 2 operation(s) for receivable sale.
+- [Lead Bank User Account API](https://apis.io/apis/lead-bank/lead-bank-user-account-api/) — The User Account API from Lead Bank — 8 operation(s) for user account.
+- [Lead Bank User Credit Balance API](https://apis.io/apis/lead-bank/lead-bank-user-credit-balance-api/) — The User Credit Balance API from Lead Bank — 6 operation(s) for user credit balance.
+- [Lead Bank User Credit Transaction API](https://apis.io/apis/lead-bank/lead-bank-user-credit-transaction-api/) — The User Credit Transaction API from Lead Bank — 3 operation(s) for user credit transaction.
+- [Lead Bank AC Hv2 API](https://apis.io/apis/lead-bank/lead-bank-achv2-api/) — The ACHv2 API from Lead Bank, for achv2.
+- [Lead Bank Blockchain Deposit Address Beta API](https://apis.io/apis/lead-bank/lead-bank-blockchain-deposit-address-beta-api/) — The Blockchain Deposit Address Beta API from Lead Bank, for blockchain deposit address beta.
+- [Lead Bank Blockchain Payment Beta API](https://apis.io/apis/lead-bank/lead-bank-blockchain-payment-beta-api/) — The Blockchain Payment Beta API from Lead Bank, for blockchain payment beta.
+- [Lead Bank Sandbox API](https://apis.io/apis/lead-bank/lead-bank-sandbox-api/) — The Sandbox API from Lead Bank, for sandbox.
+- [Lead Bank User Deposit Balance API](https://apis.io/apis/lead-bank/lead-bank-user-deposit-balance-api/) — The User Deposit Balance API from Lead Bank, for user deposit balance.
+- [Lead Bank User Deposit Transaction API](https://apis.io/apis/lead-bank/lead-bank-user-deposit-transaction-api/) — The User Deposit Transaction API from Lead Bank, for user deposit transaction.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Lead Bank Webhooks](https://apis.io/asyncapis/lead-bank/lead-bank-webhooks/)
 
 #### MCP servers (1)
 
@@ -112,6 +134,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Lead Bank Agentic Access](https://apis.io/agentic-access/lead-bank/lead-bank-agentic-access/)
+
+#### JSON Schema (87)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/lead-bank/lead-bank-account/)
+- [AccountNumber](https://apis.io/schemas/lead-bank/lead-bank-account-number/)
+- [AccountNumberID](https://apis.io/schemas/lead-bank/lead-bank-account-number-id/)
+- [Ach](https://apis.io/schemas/lead-bank/lead-bank-ach/)
+- [AchControls](https://apis.io/schemas/lead-bank/lead-bank-ach-controls/)
+- [AchOriginatorParameters](https://apis.io/schemas/lead-bank/lead-bank-ach-originator-parameters/)
+- [AchOriginatorUpdateParameters](https://apis.io/schemas/lead-bank/lead-bank-ach-originator-update-parameters/)
+- [Application](https://apis.io/schemas/lead-bank/lead-bank-application/)
+- [ApplicationV2](https://apis.io/schemas/lead-bank/lead-bank-application-v2/)
+- [BatchCreateEntityRelationshipsRequest](https://apis.io/schemas/lead-bank/lead-bank-batch-create-entity-relationships-request/)
+- [BlockchainPayment](https://apis.io/schemas/lead-bank/lead-bank-blockchain-payment/)
+- [Card](https://apis.io/schemas/lead-bank/lead-bank-card/)
+- [ClientLoanID](https://apis.io/schemas/lead-bank/lead-bank-client-loan-id/)
+- [CloseUserCreditBalanceRequest](https://apis.io/schemas/lead-bank/lead-bank-close-user-credit-balance-request/)
+- [CoreAccount](https://apis.io/schemas/lead-bank/lead-bank-core-account/)
+- [CoreAccountBalance](https://apis.io/schemas/lead-bank/lead-bank-core-account-balance/)
+- [CoreTransaction](https://apis.io/schemas/lead-bank/lead-bank-core-transaction/)
+- [Counterparty](https://apis.io/schemas/lead-bank/lead-bank-counterparty/)
+- [CreateAccountRequest](https://apis.io/schemas/lead-bank/lead-bank-create-account-request/)
+- [CreateAnEntityRequestBody](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-request-body/)
+- [CreateAnEntityRequestBodyV2](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-request-body-v2/)
+- [CreateAnEntitySuccessResponse](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-success-response/)
+- [CreateApplicationRequest](https://apis.io/schemas/lead-bank/lead-bank-create-application-request/)
+- [CreateApplicationRequestBodyV2](https://apis.io/schemas/lead-bank/lead-bank-create-application-request-body-v2/)
+- [Create a wire](https://apis.io/schemas/lead-bank/lead-bank-create-awire-request-body-v2/)
+- …and 62 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lead Bank Context](https://apis.io/jsonld/lead-bank/lead-bank-context/)
 
 #### Collections (17)
 
@@ -134,6 +193,12 @@ Postman and Open Collection request collections.
 - [Lead Bank Account Number Simulation API](https://apis.io/collections/lead-bank/open-lead-bank-simulation-api/)
 - [Lead Bank Account Number Subledger Balances API](https://apis.io/collections/lead-bank/open-lead-bank-subledger-balances-api/)
 - [Lead Bank Account Number Wire API](https://apis.io/collections/lead-bank/open-lead-bank-wire-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lead Bank API Rules](https://apis.io/rules/lead-bank/lead-bank-rules/)
 
 #### Security (2)
 
@@ -166,23 +231,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://lead.bank/)
 - [Documentation](https://docs.lead.bank/)
+- [Getting started](https://docs.lead.bank/get-started/quickstart/make-your-first-payment-api-call)
+- [API reference](https://docs.lead.bank/api-reference/using-the-api/authentication)
 - [Changelog](https://docs.lead.bank/changelog)
 - [Blog](https://www.lead.bank/blog)
+- [Terms of service](https://www.lead.bank/legal/terms-of-use)
+- [Privacy policy](https://www.lead.bank/legal/privacy)
+- [Status](https://status.lead.bank/)
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 50.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Contract quality | 59.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 39.0** — agent-native
+**Agent readiness 40.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,8 +275,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lead-bank/](https://apis.io/providers/lead-bank/).
 
