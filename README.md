@@ -135,7 +135,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Lead Bank Agentic Access](https://apis.io/agentic-access/lead-bank/lead-bank-agentic-access/)
 
-#### JSON Schema (87)
+#### JSON Schema (105)
 
 The data models the API reads and writes.
 
@@ -146,25 +146,25 @@ The data models the API reads and writes.
 - [AchControls](https://apis.io/schemas/lead-bank/lead-bank-ach-controls/)
 - [AchOriginatorParameters](https://apis.io/schemas/lead-bank/lead-bank-ach-originator-parameters/)
 - [AchOriginatorUpdateParameters](https://apis.io/schemas/lead-bank/lead-bank-ach-originator-update-parameters/)
+- [AchV2](https://apis.io/schemas/lead-bank/lead-bank-ach-v2/)
+- [AchV2Metadata](https://apis.io/schemas/lead-bank/lead-bank-ach-v2-metadata/)
 - [Application](https://apis.io/schemas/lead-bank/lead-bank-application/)
 - [ApplicationV2](https://apis.io/schemas/lead-bank/lead-bank-application-v2/)
 - [BatchCreateEntityRelationshipsRequest](https://apis.io/schemas/lead-bank/lead-bank-batch-create-entity-relationships-request/)
+- [BlockchainDepositAddressBeta](https://apis.io/schemas/lead-bank/lead-bank-blockchain-deposit-address-beta/)
 - [BlockchainPayment](https://apis.io/schemas/lead-bank/lead-bank-blockchain-payment/)
+- [BlockchainPaymentBeta](https://apis.io/schemas/lead-bank/lead-bank-blockchain-payment-beta/)
 - [Card](https://apis.io/schemas/lead-bank/lead-bank-card/)
 - [ClientLoanID](https://apis.io/schemas/lead-bank/lead-bank-client-loan-id/)
 - [CloseUserCreditBalanceRequest](https://apis.io/schemas/lead-bank/lead-bank-close-user-credit-balance-request/)
+- [CloseUserDepositBalanceRequest](https://apis.io/schemas/lead-bank/lead-bank-close-user-deposit-balance-request/)
 - [CoreAccount](https://apis.io/schemas/lead-bank/lead-bank-core-account/)
 - [CoreAccountBalance](https://apis.io/schemas/lead-bank/lead-bank-core-account-balance/)
 - [CoreTransaction](https://apis.io/schemas/lead-bank/lead-bank-core-transaction/)
 - [Counterparty](https://apis.io/schemas/lead-bank/lead-bank-counterparty/)
 - [CreateAccountRequest](https://apis.io/schemas/lead-bank/lead-bank-create-account-request/)
 - [CreateAnEntityRequestBody](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-request-body/)
-- [CreateAnEntityRequestBodyV2](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-request-body-v2/)
-- [CreateAnEntitySuccessResponse](https://apis.io/schemas/lead-bank/lead-bank-create-an-entity-success-response/)
-- [CreateApplicationRequest](https://apis.io/schemas/lead-bank/lead-bank-create-application-request/)
-- [CreateApplicationRequestBodyV2](https://apis.io/schemas/lead-bank/lead-bank-create-application-request-body-v2/)
-- [Create a wire](https://apis.io/schemas/lead-bank/lead-bank-create-awire-request-body-v2/)
-- …and 62 more published on APIs.io
+- …and 80 more published on APIs.io
 
 #### JSON-LD (1)
 
